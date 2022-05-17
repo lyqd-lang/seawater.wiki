@@ -25,3 +25,4 @@ extern do_something();
 extern do_something_but_with_params(num a);
 extern do_something_but_with_params_and_a_return_type(num a, num b) -> num;
 ```
+<br/><br/>Return to [home](https://github.com/lyqd-lang/seawater/wiki)
