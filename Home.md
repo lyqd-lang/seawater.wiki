@@ -11,3 +11,4 @@ Documentation for writing lyqd code with the SeaWater dialect
  * [For loops](https://github.com/lyqd-lang/seawater/wiki/For-loops)
 ### Preprocessor
 TODO: this section
+https://github.com/lyqd-lang/lyqd-preproc
