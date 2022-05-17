@@ -12,3 +12,4 @@ And finally you can add an alias for your employees:<br/>
 ```
 employ std.io -> stdio;
 ```
+<br/><br/>Return to [home](https://github.com/lyqd-lang/seawater/wiki)
