@@ -24,3 +24,4 @@ add(a, 12); // Compiler error
 a = 1;
 add(a, 12); // Now we all good
 ```
+<br/><br/>Return to [home](https://github.com/lyqd-lang/seawater/wiki)
