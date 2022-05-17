@@ -16,3 +16,22 @@ if a { ... }
 if a + b { ... }
 if a / 10 * 63 - 100 * 4 / 2 { ... }
 ```
+Because of all the factors mentioned above, you can define an if statement like so:
+```
+if a b;
+```
+where the condition is `a` and teh body is `b`.<br/>
+As any other language, clyqd also has else/elseif which can be done like so:<br/>
+```
+if a {
+    ...
+} else if b {
+    ...
+} else if c {
+    ...
+} else if d {
+    ...
+} else {
+    ...
+}
+```
