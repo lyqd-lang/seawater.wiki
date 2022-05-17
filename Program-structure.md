@@ -32,3 +32,5 @@ Commants! They are the exact same as in C:
 This is a multi-line comment
 */
 ```
+
+<br/><br/>Return to [home](https://github.com/lyqd-lang/seawater/wiki)
