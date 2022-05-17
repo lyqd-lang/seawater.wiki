@@ -4,3 +4,4 @@ Documentation for writing lyqd code with the SeaWater dialect
  * [Employ](https://github.com/lyqd-lang/seawater/wiki/Employ-statement)
 ### Control flow
  * [Function Decleration](https://github.com/lyqd-lang/seawater/wiki/Function-Declerations)
+ * [If statements](https://github.com/lyqd-lang/seawater/wiki/If-statements)
