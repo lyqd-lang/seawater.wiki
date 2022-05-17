@@ -1,6 +1,7 @@
 Documentation for writing lyqd code with the SeaWater dialect
 
 ### Basic syntax
+ * [Basic program structure](https://github.com/lyqd-lang/seawater/wiki/Program-structure)
  * [Employ](https://github.com/lyqd-lang/seawater/wiki/Employ-statement)
 ### Control flow
  * [Function Decleration](https://github.com/lyqd-lang/seawater/wiki/Function-Declerations)
