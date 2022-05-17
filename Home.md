@@ -6,3 +6,4 @@ Documentation for writing lyqd code with the SeaWater dialect
  * [Function Decleration](https://github.com/lyqd-lang/seawater/wiki/Function-Declerations)
  * [If statements](https://github.com/lyqd-lang/seawater/wiki/If-statements)
  * [While loops](https://github.com/lyqd-lang/seawater/wiki/While-loops)
+ * [For loops](https://github.com/lyqd-lang/seawater/wiki/For-loops)
