@@ -33,6 +33,24 @@ struct Vector3 {
 }
 Vector3.add(some_vector);
 ```
-It'll throw a compiler error.<br/>
+It'll throw a compiler error.<br/><br/>
+To create a new struct instance, you can use this syntax:
+```
+struct Point {
+    int x;
+    int y;
+}
 
+Point a = new Point(1, 2);
+```
+In the example above, we call `Point` with `1, 2`. This will set the x value to 1 and y valye to 2.<br/>
+When consructing a new struct this way, you must provide a value for every variable in the struct.<br/>
+If you don't have all the values yet, you can do C style definitions:
+```
+struct Point { ... }
+Point a;
+a.x = 1;
+...
+a.y = 2;
+```
 <br/><br/>Return to [home](https://github.com/lyqd-lang/seawater/wiki)
